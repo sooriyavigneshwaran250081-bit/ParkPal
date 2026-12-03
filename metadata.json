@@ -1,0 +1,6 @@
+{
+  "name": "PARKPAL",
+  "description": "PARKPAL – Public Transport Planner App. Plan bus routes, calculate sample fares, save frequent journeys, and track travel records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
